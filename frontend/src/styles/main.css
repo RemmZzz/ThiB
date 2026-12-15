@@ -79,6 +79,9 @@
 * {
   box-sizing: border-box;
 }
+html {
+  scrollbar-gutter: stable;
+}
 body {
   margin: 0;
   font: var(--base)/1.56 var(--font);

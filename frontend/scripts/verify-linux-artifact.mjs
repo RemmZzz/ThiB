@@ -422,9 +422,11 @@ async function runOfflineAndUpdate() {
   assert.deepEqual(await reopened.snapshot(), submittedSnapshot);
 
   await browser.send('Target.closeTarget', { targetId: peer.targetId });
+  const expectedRelease = process.env.THIB_EXPECTED_RELEASE ?? '0.1.0-linux-update';
   await reopened.click('Cập nhật ThiB');
-  await reopened.wait(() =>
-    document.querySelector('main')?.textContent.includes('0.1.0-linux-update'),
+  await reopened.wait(
+    (rel) => document.querySelector('main')?.textContent.includes(rel),
+    expectedRelease,
   );
   assert.deepEqual(await reopened.snapshot(), submittedSnapshot);
   const cacheKeys = await reopened.evaluate(() => caches.keys());

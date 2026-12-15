@@ -1,0 +1,113 @@
+{
+  "checkedAt": "2026-12-15T16:18:16.163Z",
+  "prodUrl": "https://thi-b.vercel.app",
+  "browser": "Chrome/159.0.8154.58",
+  "build": "75b68043d1a8108a0799",
+  "appVersion": "0.1.0",
+  "bankVersion": "2025:a93836648aa2f047f386d09050bfe3f9590c9db852c253c3c919984c0e0037f6",
+  "totalOfflineAssets": 350,
+  "decodedImages": 319,
+  "stressResults": [
+    {
+      "count": 0,
+      "stored": true,
+      "bytes": 690,
+      "stringifyMs": 0,
+      "parseMs": 0,
+      "setItemMs": 0.2
+    },
+    {
+      "count": 10,
+      "stored": true,
+      "bytes": 173242,
+      "stringifyMs": 0.4,
+      "parseMs": 0.2,
+      "setItemMs": 0.7
+    },
+    {
+      "count": 100,
+      "stored": true,
+      "bytes": 831952,
+      "stringifyMs": 1.4,
+      "parseMs": 0.8,
+      "setItemMs": 3.5
+    },
+    {
+      "count": 500,
+      "stored": true,
+      "bytes": 3760352,
+      "stringifyMs": 6,
+      "parseMs": 3.2,
+      "setItemMs": 16.7
+    },
+    {
+      "count": 1000,
+      "stored": false,
+      "bytes": 7420852,
+      "stringifyMs": 12.1,
+      "parseMs": 6.1,
+      "error": "QuotaExceededError",
+      "previousPreserved": true
+    }
+  ],
+  "responsiveSummary": {
+    "routes": 14,
+    "widths": [
+      320,
+      375,
+      390,
+      768,
+      1024,
+      1440,
+      1920
+    ],
+    "themes": [
+      "light",
+      "dark",
+      "system"
+    ],
+    "totalViews": 294,
+    "landscapeChecked": "640x360",
+    "reflowChecked": "320x480 DPR 2"
+  },
+  "accessibilitySummary": {
+    "skipLink": "Đến nội dung chính",
+    "contrast": [
+      {
+        "theme": "light",
+        "heading": 17.12,
+        "primary": 6.62
+      },
+      {
+        "theme": "dark",
+        "heading": 14.18,
+        "primary": 6.53
+      }
+    ],
+    "dialogFocusTrapAndRestore": true,
+    "reducedMotionRespected": true,
+    "timerAriaLive": "off",
+    "touchTargetsPx": {
+      "option": [
+        328,
+        74
+      ],
+      "submit": [
+        66,
+        44
+      ]
+    }
+  },
+  "consoleErrors": [],
+  "networkErrors": [],
+  "stages": [
+    "Dashboard + Question Bank (600q, search, filter, zoom/Escape, no-progress reveal, scroll/history) PASS.",
+    "Practice Engine (dual image Q362, confirm, progress=1, bookmark) PASS.",
+    "Exam Engine (50q random, reload keeps deadline, Escape cancel, submit, 30q official B, invalid routes) PASS.",
+    "History, Statistics, Backup/Restore JSON, and Storage Stress (0/10/100/500/1000 exams) PASS.",
+    "Responsive Matrix on Production PASS (294 route views + landscape + 320px DPR 2 reflow).",
+    "Accessibility Audit on Production PASS (AX tree, skip link, contrast, dialog focus, reduced motion, touch >=44px).",
+    "Production PWA manifest, Service Worker registration, installability (0 errors), and offline download PASS.",
+    "Production Offline PASS: 350/350 SHA-256 + 319/319 decoded images + reload + browser restart + offline exam submit + remove cache keeps learning data."
+  ]
+}
