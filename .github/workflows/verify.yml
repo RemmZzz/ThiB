@@ -1,0 +1,97 @@
+name: Verify ThiB Release
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verify-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify-data:
+    name: Python Data Validation & Unit Tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+
+      - name: Run Python data validation
+        run: python -B -X utf8 -c "from pathlib import Path; import scripts.validate as v; res = v.validate(Path('.')); assert res['status'] == 'passed', res; print('VALIDATE PASS:', res['questions'], 'questions,', res['criticalCount'], 'critical,', res['imageCount'], 'images')"
+
+      - name: Run Python unit tests
+        run: python -B -X utf8 -m unittest discover -s tests -v
+
+  verify-frontend-linux:
+    name: Linux Clean Install, Audit & Production Build
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: 'npm'
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Show toolchain versions
+        run: |
+          node --version
+          npm --version
+
+      - name: Clean install from lockfile
+        run: npm ci --include=dev --include=optional --no-audit --no-fund
+
+      - name: Verify dependency tree & Linux native modules
+        run: |
+          npm ls --depth=0
+          node -e "import { createRequire } from 'node:module'; const req = createRequire(import.meta.url); const rolldown = await import('rolldown'); const viteReq = createRequire(req.resolve('vite/package.json')); const lcss = viteReq('lightningcss'); console.log('LINUX_NATIVE_OK', process.platform, process.arch, typeof rolldown.rolldown, typeof lcss.transform);"
+
+      - name: Dependency security audit (production & all)
+        run: |
+          npm audit --omit=dev --audit-level=moderate
+          npm audit --audit-level=high
+
+      - name: TypeScript strict check
+        run: npm run typecheck
+
+      - name: ESLint check
+        run: npm run lint
+
+      - name: Prettier format check
+        run: npm run format:check
+
+      - name: Vitest unit & integration tests
+        run: npm run test:run
+
+      - name: Production build & PWA precache generation
+        run: npm run build
+
+      - name: Verify release artifact integrity
+        run: |
+          node -e "
+            import { readFileSync, existsSync } from 'node:fs';
+            const manifest = JSON.parse(readFileSync('dist/offline-manifest.json', 'utf8'));
+            if (manifest.data.length !== 323) throw new Error('Expected 323 data assets');
+            if (!existsSync('dist/service-worker.js')) throw new Error('Missing service-worker.js');
+            if (!existsSync('dist/manifest.webmanifest')) throw new Error('Missing manifest.webmanifest');
+            for (const entry of [...manifest.shell, ...manifest.data]) {
+              if (!existsSync('dist/' + entry.path)) throw new Error('Missing dist/' + entry.path);
+            }
+            console.log('ARTIFACT_OK', manifest.build, 'shell=', manifest.shell.length, 'data=', manifest.data.length);
+          "

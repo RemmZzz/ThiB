@@ -1,0 +1,95 @@
+{
+  "status": "passed",
+  "checks": {
+    "questionIds": {
+      "passed": true,
+      "errors": []
+    },
+    "questionFields": {
+      "passed": true,
+      "errors": []
+    },
+    "textAndOptions": {
+      "passed": true,
+      "errors": []
+    },
+    "sourcePages": {
+      "passed": true,
+      "errors": []
+    },
+    "answers": {
+      "passed": true,
+      "errors": []
+    },
+    "underlineCoverage": {
+      "passed": true,
+      "errors": []
+    },
+    "categories": {
+      "passed": true,
+      "errors": []
+    },
+    "criticalQuestions": {
+      "passed": true,
+      "errors": []
+    },
+    "imageLinks": {
+      "passed": true,
+      "errors": []
+    },
+    "duplicateQuestions": {
+      "passed": true,
+      "errors": []
+    },
+    "manualReview": {
+      "passed": true,
+      "errors": []
+    },
+    "sourceIntegrity": {
+      "passed": true,
+      "errors": []
+    }
+  },
+  "questions": 600,
+  "answerCount": 600,
+  "criticalCount": 60,
+  "imageCount": 319,
+  "chapterCounts": {
+    "1": 180,
+    "2": 25,
+    "3": 58,
+    "4": 37,
+    "5": 185,
+    "6": 115
+  },
+  "sameTextDifferentImages": [
+    [
+      389,
+      396
+    ],
+    [
+      392,
+      393
+    ],
+    [
+      395,
+      397
+    ],
+    [
+      419,
+      420
+    ],
+    [
+      462,
+      463
+    ],
+    [
+      480,
+      481
+    ],
+    [
+      567,
+      568
+    ]
+  ]
+}

@@ -1,0 +1,40 @@
+# syntax=docker/dockerfile:1
+# Linux glibc clean install & production build verification for ThiB frontend.
+# Build from repository root: docker build -f frontend/Dockerfile.verify .
+FROM node:24-bookworm-slim
+
+ENV CI=true
+
+WORKDIR /workspace
+
+# Copy only source data required by frontend/scripts/sync-data.mjs
+COPY data/questions.json data/categories.json data/critical_questions.json ./data/
+COPY assets/questions ./assets/questions
+COPY reports/extraction_report.json ./reports/extraction_report.json
+
+# Copy frontend dependency manifests first for clean install
+WORKDIR /workspace/frontend
+COPY frontend/package.json frontend/package-lock.json ./
+
+# Clean install strictly from lockfile with dev & optional native dependencies
+RUN node --version \
+  && npm --version \
+  && npm ci --include=dev --include=optional --no-audit --no-fund \
+  && npm ls --depth=0
+
+# Copy frontend source, configuration, static public assets (excluding synced data/images), pwa, scripts, tests
+COPY frontend/index.html frontend/tsconfig.json frontend/vite.config.ts frontend/eslint.config.js frontend/vercel.json frontend/.prettierrc.json frontend/.prettierignore ./
+COPY frontend/src ./src
+COPY frontend/public/favicon.svg frontend/public/manifest.webmanifest frontend/public/robots.txt frontend/public/theme-init.js ./public/
+COPY frontend/public/icons ./public/icons
+COPY frontend/pwa ./pwa
+COPY frontend/scripts ./scripts
+COPY frontend/tests ./tests
+
+# Verify Linux native binaries, static checks, unit tests, and clean production build
+RUN node -e "import { createRequire } from 'node:module'; const req = createRequire(import.meta.url); const rolldown = await import('rolldown'); const viteReq = createRequire(req.resolve('vite/package.json')); const lcss = viteReq('lightningcss'); console.log('LINUX_NATIVE_OK', process.platform, process.arch, typeof rolldown.rolldown, typeof lcss.transform);" \
+  && npm run typecheck \
+  && npm run lint \
+  && npm run format:check \
+  && npm run test:run \
+  && npm run build

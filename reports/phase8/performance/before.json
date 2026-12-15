@@ -1,0 +1,70 @@
+{
+  "product": "Chrome/159.0.8154.58",
+  "origin": "http://127.0.0.1:4174",
+  "environment": "1440x900, cold HTTP cache, SW bypass, no throttling, local preview",
+  "sizes": {
+    "files": 344,
+    "total": 6149441,
+    "js": 487762,
+    "jsGzip": 157514,
+    "css": 21311,
+    "json": 459861,
+    "images": 5178095
+  },
+  "runs": [
+    {
+      "path": "/",
+      "requestCount": 16,
+      "transferred": 187383,
+      "fcp": 32,
+      "lcp": 432,
+      "cls": 0.000040086180363188674,
+      "blockingMsAfterFcp": 0
+    },
+    {
+      "path": "/",
+      "requestCount": 15,
+      "transferred": 186302,
+      "fcp": 20,
+      "lcp": 368,
+      "cls": 0.000040086180363188674,
+      "blockingMsAfterFcp": 0
+    },
+    {
+      "path": "/",
+      "requestCount": 15,
+      "transferred": 186302,
+      "fcp": 20,
+      "lcp": 384,
+      "cls": 0.000040086180363188674,
+      "blockingMsAfterFcp": 0
+    },
+    {
+      "path": "/questions",
+      "requestCount": 12,
+      "transferred": 182254,
+      "fcp": 20,
+      "lcp": 376,
+      "cls": 0.000040086180363188674,
+      "blockingMsAfterFcp": 0
+    },
+    {
+      "path": "/questions",
+      "requestCount": 12,
+      "transferred": 182254,
+      "fcp": 24,
+      "lcp": 368,
+      "cls": 0.000040086180363188674,
+      "blockingMsAfterFcp": 0
+    },
+    {
+      "path": "/questions",
+      "requestCount": 12,
+      "transferred": 182254,
+      "fcp": 20,
+      "lcp": 372,
+      "cls": 0.000040086180363188674,
+      "blockingMsAfterFcp": 0
+    }
+  ]
+}

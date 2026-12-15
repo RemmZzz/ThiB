@@ -1,0 +1,33 @@
+{
+  "buildEnvironment": "Docker Linux glibc (node:24-bookworm-slim, x86_64, Node v24.24.0)",
+  "servingEnvironment": "Local loopback Node HTTP server emulating frontend/vercel.json",
+  "browserEnvironment": "Edg/159.0.4402.55",
+  "linuxBuildA": "75b68043d1a8108a0799",
+  "linuxBuildB": "aa7da101bddbd3a2bb6d",
+  "bankVersion": "2025:a93836648aa2f047f386d09050bfe3f9590c9db852c253c3c919984c0e0037f6",
+  "bankCacheVersion": "4834aab80b0712c6606e",
+  "shellAssets": 27,
+  "dataAssets": 323,
+  "totalAssets": 350,
+  "decodedImages": 319,
+  "routesVerified": 14,
+  "updateVerification": {
+    "deferredDuringExam": true,
+    "deferredWithTwoTabs": true,
+    "snapshotPreserved": true,
+    "oldShellCleaned": true,
+    "bankCacheReused": true,
+    "offlineResultOnBuildB": true
+  },
+  "browserErrors": [],
+  "stages": [
+    "Vercel routing/headers simulation on Linux dist A: 14 routes 200 HTML, 6 missing static assets 404, cache & security headers verified.",
+    "Linux Build A Service Worker registered, manifest valid, 0 installability errors, offline package ready.",
+    "Data Integrity (Source = public = Windows dist = Linux dist = HTTP Preview = Offline Cache) PASS: 322/322 source files + 350/350 offline assets + 319/319 decoded images.",
+    "Offline Dashboard, Question Bank, Practice (dual image Q362 + progress) PASS.",
+    "Offline Exam (50q, reload preserves deadline/answer, submit), History, Statistics PASS.",
+    "Offline JSON Export, Restore, and Reload data persistence PASS.",
+    "Browser restart completely offline preserves active exam, answer, and deadline PASS.",
+    "Linux Build A -> Linux Build B update PASS: deferred during exam & 2 tabs, old shell removed, bank cache reused, offline result opened on Build B."
+  ]
+}

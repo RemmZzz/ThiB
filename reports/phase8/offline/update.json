@@ -1,0 +1,11 @@
+{
+  "from": "75b68043d1a8108a0799",
+  "to": "fa67d1a4514173c1ce76",
+  "bank": "2025:a93836648aa2f047f386d09050bfe3f9590c9db852c253c3c919984c0e0037f6",
+  "blockedDuringExam": true,
+  "blockedWithTwoTabs": true,
+  "persisted": true,
+  "oldShellRemoved": true,
+  "bankCacheReused": true,
+  "deploymentRulesEmulated": true
+}

@@ -1,0 +1,30 @@
+{
+  "product": "Chrome/159.0.8154.58",
+  "results": [
+    {
+      "theme": "light",
+      "heading": 17.12038015750536,
+      "primary": 6.616474115859924
+    },
+    {
+      "theme": "dark",
+      "heading": 14.175274451723494,
+      "primary": 6.526152060370162
+    }
+  ],
+  "targets": {
+    "radio": [
+      313,
+      123.8125
+    ],
+    "submit": [
+      66.234375,
+      44
+    ]
+  },
+  "skip": "Đến nội dung chính",
+  "keyboard": true,
+  "dialogFocus": true,
+  "timerLive": "off",
+  "standaloneEmulation": false
+}

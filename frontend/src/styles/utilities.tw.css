@@ -1,0 +1,5 @@
+@theme {
+  --spacing: 0.25rem;
+}
+@source inline("sr-only tabular-nums");
+@tailwind utilities;

@@ -1,0 +1,18 @@
+# Preserve exact bytes of Phase 1 source data and extraction report across Windows and Linux
+data/*.json -text
+reports/extraction_report.json -text
+*.pdf binary
+*.png binary
+*.jpg binary
+
+# Keep consistent LF line endings for code, scripts, and CI/Docker configs
+*.ts text eol=lf
+*.tsx text eol=lf
+*.js text eol=lf
+*.mjs text eol=lf
+*.css text eol=lf
+*.html text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.md text eol=lf
+Dockerfile* text eol=lf

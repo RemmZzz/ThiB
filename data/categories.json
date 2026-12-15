@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "startId": 1,
+    "endId": 180,
+    "count": 180,
+    "name": "Quy định chung và quy tắc giao thông đường bộ"
+  },
+  {
+    "id": 2,
+    "startId": 181,
+    "endId": 205,
+    "count": 25,
+    "name": "Văn hóa giao thông, đạo đức người lái xe, kỹ năng phòng cháy, chữa cháy và cứu hộ, cứu nạn"
+  },
+  {
+    "id": 3,
+    "startId": 206,
+    "endId": 263,
+    "count": 58,
+    "name": "Kỹ thuật lái xe"
+  },
+  {
+    "id": 4,
+    "startId": 264,
+    "endId": 300,
+    "count": 37,
+    "name": "Cấu tạo và sửa chữa"
+  },
+  {
+    "id": 5,
+    "startId": 301,
+    "endId": 485,
+    "count": 185,
+    "name": "Báo hiệu đường bộ"
+  },
+  {
+    "id": 6,
+    "startId": 486,
+    "endId": 600,
+    "count": 115,
+    "name": "Giải thế sa hình và kỹ năng xử lý tình huống giao thông"
+  }
+]

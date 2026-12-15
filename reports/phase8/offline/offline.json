@@ -1,0 +1,18 @@
+{
+  "product": "Chrome/159.0.8154.58",
+  "build": "75b68043d1a8108a0799",
+  "assets": 350,
+  "stages": [
+    "Đăng ký, manifest, điều kiện cài đặt Chromium và tải gói đạt.",
+    "Ba JSON, 319 ảnh và tất cả chunk khớp SHA-256 khi dùng offline; 319 ảnh giải mã được.",
+    "Practice offline, ảnh đôi và tiến độ sau xác nhận đạt.",
+    "Exam offline, nộp thủ công, reload giữ deadline và tự nộp ngoài màn hình làm bài đạt.",
+    "Thống kê, lịch sử, cài đặt, sao lưu/khôi phục và Back/Forward offline đạt.",
+    "Cache thiếu ảnh, JSON và chunk, tải lỗi khi mất mạng, phục hồi, xóa cache giữ dữ liệu đạt.",
+    "Đóng hẳn và mở lại trình duyệt khi mất mạng giữ phiên, đáp án và deadline."
+  ],
+  "handled": [
+    "503 http://127.0.0.1:49681/data/questions.json",
+    "503 http://127.0.0.1:49681/assets/StatisticsPage-AxSdZw32.js"
+  ]
+}

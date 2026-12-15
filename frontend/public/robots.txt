@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /exam/session/
+Disallow: /exam/result/
+Disallow: /history
+Disallow: /statistics
+Disallow: /settings

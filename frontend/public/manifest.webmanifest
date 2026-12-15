@@ -1,0 +1,22 @@
+{
+  "id": "./",
+  "name": "ThiB – Ôn thi lý thuyết lái xe",
+  "short_name": "ThiB",
+  "description": "Ôn lý thuyết giấy phép lái xe hạng B với bộ 600 câu hỏi năm 2025 và thi thử ngoại tuyến.",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#2153cc",
+  "icons": [
+    { "src": "icons/thib-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/thib-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    {
+      "src": "icons/thib-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

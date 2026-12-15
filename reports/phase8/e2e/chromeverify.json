@@ -1,0 +1,49 @@
+{
+  "product": "Chrome/159.0.8154.58",
+  "routeTypes": 14,
+  "routeViews": 84,
+  "widths": [
+    320,
+    768,
+    1440
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "safeAreaEmulated": false,
+  "landscape": "640x360",
+  "reflow": "320x480 DPR 2",
+  "timings": {
+    "generationMs": 318,
+    "submitMs": 327
+  },
+  "storage": [
+    {
+      "count": 100,
+      "stored": true,
+      "utf8Bytes": 831469,
+      "stringifyMs": 1.199999999254942,
+      "parseMs": 0.8000000007450581,
+      "setItemMs": 2.8999999994412065
+    },
+    {
+      "count": 500,
+      "stored": true,
+      "utf8Bytes": 3758269,
+      "stringifyMs": 5.599999999627471,
+      "parseMs": 2.900000000372529,
+      "setItemMs": 14.599999999627471
+    },
+    {
+      "count": 1000,
+      "stored": false,
+      "utf8Bytes": 7416769,
+      "stringifyMs": 11.599999999627471,
+      "parseMs": 6.1000000005587935,
+      "error": "QuotaExceededError",
+      "previousPreserved": true
+    }
+  ],
+  "errors": []
+}
