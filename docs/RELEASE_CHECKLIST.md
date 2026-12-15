@@ -9,21 +9,21 @@
 - [x] TypeScript strict, ESLint, Prettier, toàn bộ Vitest (`113/113`) PASS trên cả Windows và Linux Docker.
 - [x] Production build tái tạo được (reproducible), không phụ thuộc đường dẫn Windows, không lộ secret.
 - [x] `CHANGELOG.md`, `RELEASE_NOTES.md`, `README.md`, `USER_GUIDE.md`, `DEPLOYMENT_GUIDE.md`, `ROLLBACK_GUIDE.md`, `MAINTENANCE_GUIDE.md` và `FINAL_ACCEPTANCE_CHECKLIST.md` hoàn chỉnh.
-- [ ] **Xác nhận pháp lý/bản quyền nội dung**: Chủ dự án rà soát quyền sử dụng công khai bộ 600 câu hỏi và hình ảnh nguồn trước khi công bố rộng rãi (không tự thêm license cho tài liệu bên thứ ba).
-- [ ] **Phê duyệt GO từ Chủ dự án** cho việc merge nhánh `release/phase-9` vào `main`, tạo tag `v1.0.0` và phát hành GitHub Release.
+- [x] **Xác nhận pháp lý/bản quyền nội dung**: Chủ dự án đã xác nhận quyền phân phối công khai dữ liệu nguồn.
+- [x] **Phê duyệt GO từ Chủ dự án** cho việc merge nhánh `release/phase-9` vào `main`, tạo tag `v1.0.0` và phát hành GitHub Release.
 
-## 2. Khi phát hành (Release Execution — chỉ chạy sau khi được phê duyệt)
+## 2. Khi phát hành (Release Execution)
 
-- [ ] Merge PR từ `release/phase-9` vào `main` sau khi GitHub Actions `.github/workflows/verify.yml` chạy xanh.
-- [ ] Xác nhận Vercel Production triển khai commit mới nhất từ `main` với trạng thái `Ready`.
-- [ ] Tạo Git tag `v1.0.0` và GitHub Release kèm nội dung từ `RELEASE_NOTES.md`.
+- [x] Merge PR #1 (`https://github.com/RemmZzz/ThiB/pull/1`) từ `release/phase-9` vào `main` (`4848dc0`) sau khi GitHub Actions Run `49588862413` chạy xanh.
+- [x] Xác nhận GitHub Actions Run `49589096838` trên `main` và Vercel Production Deployment (`GLVUU57VtfxvMBKN8TejMnAebydj`) hoàn tất trạng thái `success`.
+- [x] Tạo annotated tag `v1.0.0` trên commit `4848dc0` và phát hành GitHub Release (`https://github.com/RemmZzz/ThiB/releases/tag/v1.0.0`) kèm nội dung từ `RELEASE_NOTES.md`.
 
 ## 3. Sau khi phát hành (Post-Release Verification)
 
-- [ ] Chạy `cd frontend && node scripts/verify-production-http.mjs` đối chiếu `https://thi-b.vercel.app/`:
-  - `offline-manifest.json` hiển thị `"appVersion": "1.0.0"` và `build` hash mới.
+- [x] Chạy `cd frontend && node scripts/verify-production-http.mjs` đối chiếu `https://thi-b.vercel.app/`:
+  - `offline-manifest.json` hiển thị `"appVersion": "1.0.0"` và `build: "c6bb5c442d7748efdb0e"`.
   - 14/14 route trả `200 HTML`, 6/6 static asset thiếu trả `404`.
   - Security headers (`CSP`, `HSTS`, `nosniff`, `Referrer-Policy`, `Permissions-Policy`) và `Cache-Control` đúng chuẩn.
   - 350/350 tài nguyên khớp SHA-256 và `322/322` khớp nguồn.
-- [ ] Kiểm tra luồng cập nhật Service Worker từ bản `0.1.0` đang cài trên trình duyệt sang `1.0.0` không làm mất dữ liệu học tập.
-- [ ] Theo dõi Vercel logs và thực hiện kiểm thử bổ sung trên thiết bị vật lý (Android/iOS), Firefox, Safari và screen reader.
+- [x] Chạy Post-deploy Production E2E & Offline trên `v1.0.0` bằng Chrome 159 & Edge 159 (`prod-chrome-v1.json`, `prod-edge-v1.json`, `0` lỗi console/network) và kiểm tra luồng cập nhật Service Worker `0.1.0 → 1.0.0` (`update-0.1.0-to-1.0.0.json`).
+- [ ] Tiếp tục theo dõi vận hành và bổ sung kiểm thử trên thiết bị vật lý (Android/iOS), Firefox, Safari và screen reader trong vòng bảo trì sau phát hành.

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-15T16:06:19.279Z",
+  "checkedAt": "2026-12-15T16:29:45.060Z",
   "prodUrl": "https://thi-b.vercel.app",
   "tlsInfo": {
     "authorized": true,
@@ -32,7 +32,7 @@
       "xContentTypeOptions": "nosniff",
       "referrerPolicy": "strict-origin-when-cross-origin",
       "permissionsPolicy": "camera=(), microphone=(), geolocation=()",
-      "etag": "W/\"d67cdcf418f897189292852827531d0b\"",
+      "etag": "W/\"220df6482ded569ff98f88cae790d4da\"",
       "xVercelCache": "HIT"
     },
     {
@@ -45,7 +45,7 @@
       "xContentTypeOptions": "nosniff",
       "referrerPolicy": "strict-origin-when-cross-origin",
       "permissionsPolicy": "camera=(), microphone=(), geolocation=()",
-      "etag": "W/\"d67cdcf418f897189292852827531d0b\"",
+      "etag": "W/\"220df6482ded569ff98f88cae790d4da\"",
       "xVercelCache": "HIT"
     },
     {
@@ -58,8 +58,8 @@
       "xContentTypeOptions": "nosniff",
       "referrerPolicy": "strict-origin-when-cross-origin",
       "permissionsPolicy": "camera=(), microphone=(), geolocation=()",
-      "etag": "W/\"26787359c8f32f33ce591f26a9b72d9d\"",
-      "xVercelCache": "HIT"
+      "etag": "W/\"6f26fab58a0c34cb2ee56f3a864d5614\"",
+      "xVercelCache": "MISS"
     },
     {
       "path": "/manifest.webmanifest",
@@ -72,7 +72,7 @@
       "referrerPolicy": "strict-origin-when-cross-origin",
       "permissionsPolicy": "camera=(), microphone=(), geolocation=()",
       "etag": "\"b8232f8b82500ef3329fc98a6516da74\"",
-      "xVercelCache": "HIT"
+      "xVercelCache": "MISS"
     },
     {
       "path": "/offline-manifest.json",
@@ -84,7 +84,7 @@
       "xContentTypeOptions": "nosniff",
       "referrerPolicy": "strict-origin-when-cross-origin",
       "permissionsPolicy": "camera=(), microphone=(), geolocation=()",
-      "etag": "W/\"7d97eac68b366947944ae1d4fbfa93f6\"",
+      "etag": "W/\"a43f3d76f4de8d878892629182cf4a51\"",
       "xVercelCache": "HIT"
     },
     {
@@ -98,7 +98,7 @@
       "referrerPolicy": "strict-origin-when-cross-origin",
       "permissionsPolicy": "camera=(), microphone=(), geolocation=()",
       "etag": "\"1d585b8cb560956f0d4a9d4316d6878e\"",
-      "xVercelCache": "HIT"
+      "xVercelCache": "MISS"
     },
     {
       "path": "/favicon.svg",
@@ -111,7 +111,7 @@
       "referrerPolicy": "strict-origin-when-cross-origin",
       "permissionsPolicy": "camera=(), microphone=(), geolocation=()",
       "etag": "W/\"5a21366dad5304996f8da5be25f214da\"",
-      "xVercelCache": "HIT"
+      "xVercelCache": "MISS"
     },
     {
       "path": "/robots.txt",
@@ -137,7 +137,7 @@
       "referrerPolicy": "strict-origin-when-cross-origin",
       "permissionsPolicy": "camera=(), microphone=(), geolocation=()",
       "etag": "W/\"bafad5909b6a854abc80f444435f9aeb\"",
-      "xVercelCache": "HIT"
+      "xVercelCache": "MISS"
     },
     {
       "path": "/data/categories.json",
@@ -150,7 +150,7 @@
       "referrerPolicy": "strict-origin-when-cross-origin",
       "permissionsPolicy": "camera=(), microphone=(), geolocation=()",
       "etag": "\"b3fc83fe3fadbf8512e06007ca9b483f\"",
-      "xVercelCache": "HIT"
+      "xVercelCache": "MISS"
     },
     {
       "path": "/data/critical_questions.json",
@@ -163,7 +163,7 @@
       "referrerPolicy": "strict-origin-when-cross-origin",
       "permissionsPolicy": "camera=(), microphone=(), geolocation=()",
       "etag": "\"85a7264d4abd3ff4c92bbfa0ede8ebd5\"",
-      "xVercelCache": "HIT"
+      "xVercelCache": "MISS"
     },
     {
       "path": "/data/bank-metadata.json",
@@ -176,7 +176,7 @@
       "referrerPolicy": "strict-origin-when-cross-origin",
       "permissionsPolicy": "camera=(), microphone=(), geolocation=()",
       "etag": "W/\"873def300b9a8f6c5b2d87de62de0b5a\"",
-      "xVercelCache": "HIT"
+      "xVercelCache": "MISS"
     },
     {
       "path": "/assets/questions/q362-1.png",
@@ -192,7 +192,7 @@
       "xVercelCache": "MISS"
     },
     {
-      "path": "/assets/index-DZv-KQdE.js",
+      "path": "/assets/index-B0tTvwFU.js",
       "status": 200,
       "contentType": "application/javascript; charset=utf-8",
       "cacheControl": "public, max-age=31536000, immutable",
@@ -201,11 +201,11 @@
       "xContentTypeOptions": "nosniff",
       "referrerPolicy": "strict-origin-when-cross-origin",
       "permissionsPolicy": "camera=(), microphone=(), geolocation=()",
-      "etag": "W/\"616784cd26ef01375efa159c0f645a90\"",
-      "xVercelCache": "HIT"
+      "etag": "W/\"67da5121aed24c451a0b396a042e08d9\"",
+      "xVercelCache": "MISS"
     },
     {
-      "path": "/assets/index-BQr0mGTb.css",
+      "path": "/assets/index-DRxV0ySF.css",
       "status": 200,
       "contentType": "text/css; charset=utf-8",
       "cacheControl": "public, max-age=31536000, immutable",
@@ -214,8 +214,8 @@
       "xContentTypeOptions": "nosniff",
       "referrerPolicy": "strict-origin-when-cross-origin",
       "permissionsPolicy": "camera=(), microphone=(), geolocation=()",
-      "etag": "W/\"bdbafe74832b8e6c34df715a06ec41c8\"",
-      "xVercelCache": "HIT"
+      "etag": "W/\"50ca5e70346ad85c98e7734f5b9891f6\"",
+      "xVercelCache": "MISS"
     }
   ]
 }
