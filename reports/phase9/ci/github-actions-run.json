@@ -1,0 +1,153 @@
+{
+  "id": 49579173790,
+  "name": "Verify ThiB Release",
+  "headSha": "47b3b3b24dbd46e0a588bb596c2a22e265f09599",
+  "headBranch": "main",
+  "status": "completed",
+  "conclusion": "success",
+  "htmlUrl": "https://github.com/RemmZzz/ThiB/actions/runs/49579173790",
+  "createdAt": "2026-12-15T15:41:17Z",
+  "updatedAt": "2026-12-15T15:41:49Z",
+  "jobs": [
+    {
+      "name": "Python Data Validation & Unit Tests",
+      "status": "completed",
+      "conclusion": "success",
+      "runnerName": "GitHub Actions 1000000000",
+      "startedAt": "2026-12-15T15:41:20Z",
+      "completedAt": "2026-12-15T15:41:28Z",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Checkout repository",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Setup Python",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run Python data validation",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run Python unit tests",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Setup Python",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Checkout repository",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "name": "Linux Clean Install, Audit & Production Build",
+      "status": "completed",
+      "conclusion": "success",
+      "runnerName": "GitHub Actions 1000000001",
+      "startedAt": "2026-12-15T15:41:20Z",
+      "completedAt": "2026-12-15T15:41:49Z",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Checkout repository",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Setup Node.js 24",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Show toolchain versions",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Clean install from lockfile",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Verify dependency tree & Linux native modules",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Dependency security audit (production & all)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "TypeScript strict check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "ESLint check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Prettier format check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Vitest unit & integration tests",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Production build & PWA precache generation",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Verify release artifact integrity",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Setup Node.js 24",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Checkout repository",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    }
+  ]
+}

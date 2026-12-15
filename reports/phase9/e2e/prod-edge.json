@@ -1,0 +1,65 @@
+{
+  "checkedAt": "2026-12-15T16:18:40.101Z",
+  "prodUrl": "https://thi-b.vercel.app",
+  "browser": "Edg/159.0.4402.55",
+  "build": "75b68043d1a8108a0799",
+  "appVersion": "0.1.0",
+  "bankVersion": "2025:a93836648aa2f047f386d09050bfe3f9590c9db852c253c3c919984c0e0037f6",
+  "totalOfflineAssets": 350,
+  "decodedImages": 319,
+  "stressResults": [
+    {
+      "count": 0,
+      "stored": true,
+      "bytes": 690,
+      "stringifyMs": 0,
+      "parseMs": 0,
+      "setItemMs": 0.1
+    },
+    {
+      "count": 10,
+      "stored": true,
+      "bytes": 173222,
+      "stringifyMs": 0.4,
+      "parseMs": 0.2,
+      "setItemMs": 0.7
+    },
+    {
+      "count": 100,
+      "stored": true,
+      "bytes": 831752,
+      "stringifyMs": 1.4,
+      "parseMs": 0.8,
+      "setItemMs": 5.1
+    },
+    {
+      "count": 500,
+      "stored": true,
+      "bytes": 3759352,
+      "stringifyMs": 6.5,
+      "parseMs": 3.3,
+      "setItemMs": 17.6
+    },
+    {
+      "count": 1000,
+      "stored": false,
+      "bytes": 7418852,
+      "stringifyMs": 15.2,
+      "parseMs": 5.5,
+      "error": "QuotaExceededError",
+      "previousPreserved": true
+    }
+  ],
+  "responsiveSummary": null,
+  "accessibilitySummary": null,
+  "consoleErrors": [],
+  "networkErrors": [],
+  "stages": [
+    "Dashboard + Question Bank (600q, search, filter, zoom/Escape, no-progress reveal, scroll/history) PASS.",
+    "Practice Engine (dual image Q362, confirm, progress=1, bookmark) PASS.",
+    "Exam Engine (50q random, reload keeps deadline, Escape cancel, submit, 30q official B, invalid routes) PASS.",
+    "History, Statistics, Backup/Restore JSON, and Storage Stress (0/10/100/500/1000 exams) PASS.",
+    "Production PWA manifest, Service Worker registration, installability (0 errors), and offline download PASS.",
+    "Production Offline PASS: 350/350 SHA-256 + 319/319 decoded images + reload + browser restart + offline exam submit + remove cache keeps learning data."
+  ]
+}
